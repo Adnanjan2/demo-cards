@@ -1,0 +1,74 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f7f3f3;
+    padding-top: 30px;
+    /* height: 100%; */
+    padding-bottom: 30px;
+}
+img{
+    border-radius: 10px;
+    margin-bottom: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);}
+ 
+div.card{
+    /* border: 2px solid black; */
+    position: relative;
+    width: 400px;
+    height: 650px;
+    padding: 15px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+}
+div.card :hover{
+    /* box-shadow: 0 10px 20px rgba(0,0,0,0.2); */
+    transform: translateY(-3px);
+    transition: all 0.1s ease;
+
+}
+.but1, .but2{
+    background-color: rgb(224, 232, 235);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px; 
+    cursor: pointer;
+    font-size: 16px;
+}
+.but2{
+    background-color: rgb(224, 232, 235);
+    color: rgb(17, 16, 16);
+    margin-left: 10px;
+}
+p{
+    margin-top: 20px;
+    font-size: 16px;
+    line-height: 1.5;
+    color: #333;
+}
+button.click{
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: skyblue;
+    color: rgb(7, 6, 92);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 50px; 
+    cursor: pointer;
+    font-size: 16px;
+}
+h1{
+    margin-top: 20px;
+    font-size: 24px;
+    color: #333;
+}

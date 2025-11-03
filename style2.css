@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: gray;
+    padding: 40px;
+    display: flex;
+}
+.card{
+    background-color: white;
+    height: 320px;
+    width: 188px;
+    border-radius: 10px;
+    margin: 5px;
+
+}
+.ima{
+    padding: 5px;
+}
+img{
+    border-radius: 10px;
+}
+.capsule{
+    padding: 0 30px;
+}
+span{
+    border: 1px solid gray;
+    padding: 0 6px;
+    border-radius: 10px;
+}
+h2{
+    font-size:medium;
+    padding-top: 10px;
+}
+.content{
+    padding: 10px;
+}
+.content p{
+    font-size: 11px;
+    padding-top: 10px;
+}
+.foot{
+    text-align: center;
+    padding: 10px;
+}
+button{
+    padding: 5px 13px;
+    background-color: skyblue;
+    border: none;
+    color: blue;
+    border-radius: 20px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: goldenrod;
+    color: white;
+
+}
+.card:hover{
+    box-shadow: 0 0 10px black;
+    transform: scale(1.1);
+    transition: 0.5s;
+}
